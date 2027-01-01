@@ -3,8 +3,8 @@
 PGmigrate - PostgreSQL migrations made easy
 """
 #
-#    Copyright (c) 2016-2026 Yandex LLC <https://github.com/yandex>
-#    Copyright (c) 2016-2026 Other contributors as noted in the AUTHORS file.
+#    Copyright (c) 2016-2027 Yandex LLC <https://github.com/yandex>
+#    Copyright (c) 2016-2027 Other contributors as noted in the AUTHORS file.
 #
 #    Permission to use, copy, modify, and distribute this software and its
 #    documentation for any purpose, without fee, and without a written
